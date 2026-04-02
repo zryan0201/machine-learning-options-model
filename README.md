@@ -1,46 +1,53 @@
-# Machine Learning Options Model
+# Simple Machine Learning Models for Predicting IV/RV Mismatch in Options
 
 ## Overview
-This project applies machine learning and data analysis to financial market data, with a focus on SPY options and underlying price data. It represents one of the strongest examples in my portfolio because it combines finance context, data handling, and model-based analysis in a single project.
+This project applies machine learning methods to options-related financial data, with a focus on predicting implied volatility (IV) and realized volatility (RV) mismatch. It is one of the strongest projects in my portfolio because it combines financial context, structured data work, and model-based analysis in a way that directly reflects my interests in both data science and finance.
 
-## Why this project matters
-My long-term interest is in work that combines data science with finance. This repository reflects that direction by showing how I work with financial datasets, structure analysis in Python, and approach model-based problem solving with real market data.
+## Project objective
+The goal of this project is to explore whether relatively simple machine learning models can help identify or predict IV/RV mismatch in options data. This makes the project both technically interesting and financially meaningful, since it connects modeling work with a specific market concept rather than using machine learning in an abstract way.
 
-## What this project includes
-- `notebooks/options_model_analysis.ipynb` — the main notebook for the project
-- `exports/options_model_analysis.html` — exported HTML version of the notebook
-- `reports/Final Project Paper Report-2.pdf` — supporting project report
+## Why this project is in my portfolio
+I included this project because it best represents the direction I want to keep building toward: finance-focused analytical work that is data-driven, technically grounded, and clearly documented. It shows not only model development, but also how I approach a specialized financial problem with structure and purpose.
+
+## Repository contents
+- `notebooks/options_model_analysis.ipynb` — main notebook for the IV/RV mismatch modeling workflow
+- `exports/options_model_analysis.html` — exported notebook for browser-friendly review
+- `reports/Final Project Paper Report-2.pdf` — supporting report with additional explanation
 
 ## Skills demonstrated
 - Financial data analysis
-- Machine learning workflow
-- Working with structured market data
-- Jupyter notebook development
-- Turning technical analysis into a documented project
+- Machine learning model development
+- Working with options-related structured data
+- Translating domain concepts into measurable modeling tasks
+- Technical documentation and reporting
 
 ## Tools and technologies
 - Python
 - Jupyter Notebook
 - Parquet-based data workflow
-- Data analysis and machine learning libraries used in the notebook
+- Common data analysis and machine learning libraries used in the project
+
+## What this project shows employers
+This project demonstrates my ability to:
+- work with finance-specific datasets and concepts
+- define a focused analytical problem with clear business or market relevance
+- build and document a machine learning workflow
+- connect technical modeling work to a meaningful financial question
 
 ## Data note
-The original project includes SPY options and underlying data files in Parquet format. I may keep large raw data files outside the repository and document the data source and loading steps instead, so the repository stays lightweight and easier to review.
-
-## Project focus
-This project explores a machine learning workflow using financial data. It includes the process of loading data, analyzing patterns, and developing a model-oriented approach to a finance-related problem.
+The original version of this project used SPY options and underlying data stored in Parquet files. To keep the repository lightweight and easier to review, large raw data files may be kept outside the repository while the notebook, exported output, and project documentation remain available here.
 
 ## How to review this project
-1. Open `notebooks/options_model_analysis.ipynb` to review the complete workflow.
-2. Use `exports/options_model_analysis.html` for a quick browser-friendly view.
+1. Open `notebooks/options_model_analysis.ipynb` to review the full modeling workflow.
+2. Use `exports/options_model_analysis.html` for a quick browser-based version.
 3. Read the report in `reports/` for additional project context and explanation.
 
-## What I would improve next
+## Next improvements
 If I continue developing this project, I would:
-- refactor notebook code into reusable scripts or modules
-- add clearer model evaluation and performance discussion
-- include a lightweight sample dataset if possible
-- add a `requirements.txt` or environment file for reproducibility
+- compare several simple baseline models more explicitly
+- add clearer evaluation metrics and performance discussion
+- include a lightweight sample dataset or more detailed data-loading instructions
+- refactor notebook logic into reusable Python modules
 
-## About this repository
-This repository is part of my portfolio and highlights the kind of finance-focused data science work I want to continue building in the future.
+## Portfolio context
+This repository is a strong example of the kind of work I want to continue building: finance-focused, data-driven projects that combine domain understanding, technical implementation, and clear communication.
